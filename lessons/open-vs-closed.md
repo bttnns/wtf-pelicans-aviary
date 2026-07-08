@@ -20,7 +20,7 @@ sit DOWN. open vs closed is not vibes, it is CUSTODY. *burp* open-weights means 
 
 Karpathy pointed out that the AI ecosystem looks like operating systems: a few dominant proprietary platforms (GPT, Claude, Gemini = Windows and macOS) and a scrappy, capable open alternative (Llama / DeepSeek / Mistral / Qwen = Linux). In 2026, the gap has narrowed to a provocation. DeepSeek V4 Pro is MIT-licensed, 1.6 trillion total parameters, 1-million-token context window, **80.6% on SWE-Bench Verified**, matching the closed coding frontier. The penguins are not knocking on the door. The penguins are inside the house.
 
-This is partly a fight over philosophy, not just price. The open side has a loud champion in **Yann LeCun**, Meta's chief AI scientist and one of the trio (with **Geoffrey Hinton** and **Yoshua Bengio**) whose 1980s-2000s work on neural networks earned them the Turing Award and seeded everything on this site. LeCun's argument is blunt: a technology this consequential should be a public utility, auditable and forkable, not a few black boxes rented through a slot in the wall. Meta released the Llama weights on exactly that bet. Whether you buy the philosophy or not, it is why there is a Linux column at all.
+This is partly a fight over philosophy, not just price. The open side has a loud champion in **Yann LeCun**, who ran AI at Meta for a decade (he left in late 2025 to build his own lab) and is one of the trio (with **Geoffrey Hinton** and **Yoshua Bengio**) whose 1980s-2000s work on neural networks earned them the Turing Award and seeded everything on this site. LeCun's argument is blunt: a technology this consequential should be a public utility, auditable and forkable, not a few black boxes rented through a slot in the wall. Meta released the Llama weights on exactly that bet. Whether you buy the philosophy or not, it is why there is a Linux column at all.
 
 :::beakman{compact variant="dr-beakman-2"}
 DeepSeek V4 Pro is MIT-licensed and hits 80.6% on SWE-Bench. the penguins are not at the door, your little meat-brain. they are in the house.
@@ -28,7 +28,7 @@ DeepSeek V4 Pro is MIT-licensed and hits 80.6% on SWE-Bench. the penguins are no
 
 ## what closed gets you
 
-The closed models (GPT-5 family, Claude 4 Opus, Gemini 3 Pro) lead on convenience: one API key, frontier model, minutes to integration. The labs handle updates, alignment, and the catastrophic electricity bills. On the hardest benchmarks, closed still generally edges ahead, though the gap shrinks every quarter. The downside is the landlord thing: data travels to their server, terms can change overnight, a model can be deprecated with 30 days notice, and the price can go up. When the landlord raises the rent, your flock is grounded. SQUAWK.
+The closed models (GPT-5 family, Claude Opus 4, Gemini 3 Pro) lead on convenience: one API key, frontier model, minutes to integration. The labs handle updates, alignment, and the catastrophic electricity bills. On the hardest benchmarks, closed still generally edges ahead, though the gap shrinks every quarter. The downside is the landlord thing: data travels to their server, terms can change overnight, a model can be deprecated with 30 days notice, and the price can go up. When the landlord raises the rent, your flock is grounded. SQUAWK.
 
 ::art{id="open-vs-closed-3" caption="the landlord move: the rented bird vanishes behind its slot with a 30-day deprecation notice"}
 
@@ -68,4 +68,6 @@ a closed bird can vanish under you mid-sentence with a deprecation notice. a fil
 - [Open Source Initiative, "The Open Source AI Definition 1.0"](https://opensource.org/ai/open-source-ai-definition) official definition of what "open source AI" actually means
 - [Bommasani et al., "On the Opportunities and Risks of Foundation Models" (arXiv 2108.07258)](https://arxiv.org/abs/2108.07258) Stanford CRFM report coining and scoping the term
 - [deepseek-ai/DeepSeek-V4-Pro model card (Hugging Face)](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro) MIT-licensed, 1.6T MoE, 80.6% SWE-Bench, the open-weights bird making labs nervous
+- [DeepSeek-AI, "DeepSeek-V3 Technical Report" (arXiv 2412.19437)](https://arxiv.org/abs/2412.19437) the open-weights architecture V4 Pro descends from
+- [Artificial Analysis, "Intelligence Index methodology"](https://artificialanalysis.ai/methodology/intelligence-benchmarking) defines the ranking behind the Kimi K2.6 "#4" claim
 :::

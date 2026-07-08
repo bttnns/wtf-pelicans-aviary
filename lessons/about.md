@@ -74,8 +74,9 @@ The pelican-on-a-bicycle benchmark is simonw's idea. This is a tribute.
 - [Every Pelican That Ever Rode a Bicycle (timeline)](https://nilethebot.github.io/pelican-timeline/)
 - Andrej Karpathy, ["Intro to Large Language Models"](https://www.youtube.com/watch?v=zjkBMFhNj_g) the best 1-hour LLM primer on the internet, from someone who actually built them
 - Vaswani et al. (2017), ["Attention Is All You Need"](https://arxiv.org/abs/1706.03762) the transformer paper; the architecture every bird in this gallery runs on
-- Deng, Li (Fei-Fei Li) et al. (2009), [ImageNet](https://www.image-net.org/) the labeled-image corpus whose 2012 AlexNet moment kicked off the deep-learning era
+- Deng, Fei-Fei Li, et al. (2009), [ImageNet](https://www.image-net.org/) the labeled-image corpus whose 2012 AlexNet moment kicked off the deep-learning era
 - LeCun, Bengio, Hinton (2015), ["Deep Learning" (Nature)](https://www.nature.com/articles/nature14539) the three later-Turing-Award authors laying out the field this museum measures
 - [Liang et al., "Holistic Evaluation of Language Models (HELM)" (arXiv 2211.09110)](https://arxiv.org/abs/2211.09110) Stanford CRFM framework for multi-metric LLM evaluation
 - [Chiang et al., "Chatbot Arena: An Open Platform for Evaluating LLMs by Human Preference" (arXiv 2403.04132)](https://arxiv.org/abs/2403.04132) the paper behind [lmarena.ai](https://lmarena.ai), crowdsourced human preference rankings
+- [Krizhevsky, Sutskever, Hinton (2012), "ImageNet Classification with Deep Convolutional Neural Networks" (AlexNet, NeurIPS)](https://papers.nips.cc/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html) the actual AlexNet paper behind the "2012 moment"
 :::

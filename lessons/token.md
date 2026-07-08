@@ -65,4 +65,6 @@ a thing that eats word-confetti can write you a sonnet. that should not work, an
 - Sennrich, Haddow, Birch (ACL 2016), ["Neural Machine Translation of Rare Words with Subword Units"](https://arxiv.org/abs/1508.07909) (the paper that introduced BPE to NLP)
 - OpenAI, [tiktoken (GitHub)](https://github.com/openai/tiktoken) (the fast BPE tokenizer used by GPT models; cl100k for GPT-4, o200k for GPT-4o)
 - Hugging Face, [Tokenizers library documentation](https://huggingface.co/docs/tokenizers/en/index) (training and running tokenizers in research and production)
+- Radford et al. (2019), ["Language Models are Unsupervised Multitask Learners" (GPT-2)](https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf) (the model whose 50,257-token byte-level BPE vocab anchors this lesson; carried BPE into the GPT line)
+- Philip Gage (1994), ["A New Algorithm for Data Compression"](https://www.derczynski.com/papers/archive/BPE_Gage.pdf) (the original byte pair encoding, a compression trick Sennrich et al. later adapted for NLP)
 :::

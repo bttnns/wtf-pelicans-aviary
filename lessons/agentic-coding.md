@@ -50,7 +50,7 @@ Geoffrey Huntley figured out something that sounds absurd and turns out to be lo
 
 The clever part is what the loop *solves.* Quality degrades past roughly 100,000 to 150,000 tokens, the "Dumb Zone" where the model is too distracted to reason clearly. Huntley calls a long-running agent that never resets "deterministically bad in an undeterministic world." The loop fixes it: kill the agent, start a fresh context, feed the same spec file. The **filesystem is the memory.** The agent does not need to remember the previous run because all the code it wrote is right there on disk. Fresh context, durable state.
 
-Huntley runs the loop 12 hours overnight. By morning, dozens of incremental commits, each a short coherent run, the codebase moved forward without anyone at the keyboard. Anthropic baked this directly into Claude Code as the built-in `/loop` command.
+Huntley runs the loop overnight. By morning, dozens of incremental commits, each a short coherent run, the codebase moved forward without anyone at the keyboard. Anthropic baked this directly into Claude Code as the built-in `/loop` command.
 
 :::beakman{compact variant="dr-beakman-3" tag="DR. BEAKMAN, UNIMPRESSED"}
 the loop is not a hack, it is the fix. the model rots past ~150k tokens, so you kill it and reload the spec. the DISK is the memory, not the context.
@@ -66,7 +66,7 @@ You do not need Claude Code or Cursor. All of these tools in 2026 can point at a
 
 - **OpenCode** (the most-starred Claude Code alternative in 2026): terminal-native, model-agnostic.
 - **Cline**: a VS Code extension with a full autonomous agent mode and a community of power users.
-- **OpenHands** (formerly Devin-open): a sandboxed autonomous agent that can browse, run code, and commit.
+- **OpenHands** (formerly OpenDevin): a sandboxed autonomous agent that can browse, run code, and commit.
 - **Aider**: git-native pair programmer; every change is a diff you can review before committing.
 - **Goose**: Block's open-source autonomous coding agent (Apache 2.0, now governed by the Linux Foundation's Agentic AI Foundation); works with any LLM provider including local models via Ollama.
 - **Codex CLI**: OpenAI's terminal agent, open-sourced in 2025.
@@ -93,4 +93,6 @@ a text-predictor that learned to debug itself, on a fresh context, at 3am, while
 - Yao et al. (2022), ["ReAct: Synergizing Reasoning and Acting in Language Models"](https://arxiv.org/abs/2210.03629) (the reason-then-act loop underneath every coding agent in this lesson).
 - Jimenez et al., ["SWE-bench: Can Language Models Resolve Real-World GitHub Issues?"](https://arxiv.org/abs/2310.06770) (arXiv, 2023): the benchmark that measures agentic coding against actual GitHub issues.
 - OpenHands, [docs.openhands.dev](https://docs.openhands.dev) (open-source sandboxed agent that browses, runs code, and commits; works with any LLM).
+- Andrej Karpathy (2025), ["vibe coding" tweet](https://x.com/karpathy/status/1886192184808149383) (the primary source for the term and the exact quote).
+- Anthropic (2024), ["Building Effective Agents"](https://www.anthropic.com/engineering/building-effective-agents) (the workflows-vs-agents taxonomy under the autonomy-slider section).
 :::

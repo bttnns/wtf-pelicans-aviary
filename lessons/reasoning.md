@@ -6,7 +6,7 @@ teaches: "reasoning, chain of thought, test-time compute, reasoning tokens"
 order: 6
 ---
 
-Ask a model a hard question and it will answer instantly, confidently, and wrong. Radiantly, fluently, completely wrong. This is physics: each token does only a small amount of computation, and you cannot shove unlimited work into a single token. Karpathy's phrasing: **"there can never be too much work in any one token."** The work has to go somewhere. That somewhere is *more tokens.*
+Ask a model a hard question and it will answer instantly, confidently, and wrong. Radiantly, fluently, completely wrong. This is physics: each token does only a small amount of computation, and you cannot shove unlimited work into a single token. Karpathy's way of putting it: **there can never be too much work packed into any one token.** The work has to go somewhere. That somewhere is *more tokens.*
 
 :::beakman
 sit DOWN. one token does a fixed sliver of compute, so a hard problem has nowhere to put the work except into MORE tokens. that is the whole lesson. let the bird squawk.
@@ -56,4 +56,6 @@ and stop typing "think step by step" at a reasoning model. it already runs a hid
 - Andrej Karpathy, ["Deep Dive into LLMs like ChatGPT"](https://www.youtube.com/watch?v=7xTGNNLPyMI) (source of the "too much work in any one token" insight on prompting and computation)
 - Wei et al. (2022), ["Chain-of-Thought Prompting Elicits Reasoning in Large Language Models"](https://arxiv.org/abs/2201.11903) (the paper proving intermediate steps improve complex reasoning)
 - DeepSeek-AI (2025), ["DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning"](https://arxiv.org/abs/2501.12948) (open-weights reasoning model trained with RL, no human-annotated demonstrations)
+- Snell et al. (2024), ["Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters"](https://arxiv.org/abs/2408.03314) (the empirical backing for the test-time-compute section)
+- OpenAI (2024), ["Learning to Reason with LLMs" (o1)](https://openai.com/index/learning-to-reason-with-llms/) (primary source that reasoning is trained and that reasoning tokens are hidden/billed)
 :::

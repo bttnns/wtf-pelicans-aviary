@@ -18,7 +18,7 @@ sit DOWN. you do not program this bird, your little meat-brain. you FEED it and 
 
 ## the feed: what goes into the nest
 
-A **training set** is the enormous pile of text the bird eats once, during training, and never sees again. Modern foundation models train on roughly **15 trillion tokens**, about **50 terabytes** of filtered text (the labs do not publish exact figures): web crawls, books, code repositories, Wikipedia, forum arguments, academic papers, legal filings, and approximately eleven million words about cryptocurrency.
+A **training set** is the enormous pile of text the bird eats once, during training, and never sees again. Modern foundation models train on roughly **15 trillion tokens**, about **44 terabytes** of filtered text (the labs do not publish exact figures): web crawls, books, code repositories, Wikipedia, forum arguments, academic papers, legal filings, and approximately eleven million words about cryptocurrency.
 
 Nobody just dumps the raw internet into a GPU. The crawled text is filtered aggressively: spam removed, duplicates purged, hostile content culled. The model does not *keep* any of it afterward. It digests everything into **parameters** and then the raw data is gone. This is why models cannot quote their training data verbatim: it is not stored. It is composted into numerical weights. The bird ate it. The bird *is* it, now.
 
@@ -84,4 +84,6 @@ train a model on model output and diversity NARROWS every generation: model coll
 - Ouyang et al. (2022), ["Training language models to follow instructions with human feedback" (InstructGPT)](https://arxiv.org/abs/2203.02155) (the foundational RLHF alignment paper)
 - Christiano et al. (2017), ["Deep Reinforcement Learning from Human Preferences"](https://arxiv.org/abs/1706.03741) (original reward-model-from-human-rankings framework)
 - Ahrefs (2025), ["What percentage of new content is AI-generated?"](https://ahrefs.com/blog/what-percentage-of-new-content-is-ai-generated) (74.2% of 900k newly created pages contained some AI content: the source for the model-collapse figure)
+- Shumailov et al. (2024), ["AI models collapse when trained on recursively generated data"](https://www.nature.com/articles/s41586-024-07566-y) (Nature 631, 755-759; the primary source for model collapse, which the lesson names)
+- Rafailov et al. (2023), ["Direct Preference Optimization"](https://arxiv.org/abs/2305.18290) (the origin of DPO, named as a shipped alignment method)
 :::

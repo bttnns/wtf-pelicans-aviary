@@ -50,5 +50,6 @@ every token attends to every other token, so cost grows with the SQUARE of the l
 - Andrej Karpathy, ["How I use LLMs"](https://www.youtube.com/watch?v=EWvNQjAaOHw) (working-memory framing, when to start a new chat, context curation)
 - Vaswani et al. (2017), ["Attention Is All You Need"](https://arxiv.org/abs/1706.03762) (the Transformer paper that defines the attention mechanism underlying context windows)
 - Liu et al. (2023), ["Lost in the Middle: How Language Models Use Long Contexts"](https://arxiv.org/abs/2307.03172) (why burying facts in the middle of a long context degrades accuracy)
-- Anthropic, ["Context windows" (official API docs)](https://docs.anthropic.com/en/docs/build-with-claude/context-windows) (token limits, counting API, and model-specific context window sizes)
+- Anthropic, ["Context windows" (official API docs)](https://platform.claude.com/docs/en/build-with-claude/context-windows) (token limits, counting API, and model-specific context window sizes)
+- Meta AI (2025), ["The Llama 4 herd"](https://ai.meta.com/blog/llama-4-multimodal-intelligence/) (source for Scout's 10-million-token window)
 :::

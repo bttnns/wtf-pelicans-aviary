@@ -117,4 +117,6 @@ That is the origin story. From here we go back to the bird in front of you, the 
 - Krizhevsky, Sutskever & Hinton, ["ImageNet Classification with Deep Convolutional Neural Networks"](https://proceedings.neurips.cc/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html) (2012): AlexNet, the spark of the deep learning revolution
 - Vaswani et al., ["Attention Is All You Need"](https://arxiv.org/abs/1706.03762) (2017): the Transformer, the T in GPT, the ancestor of every bird on this site
 - [BBC, "Go master quits because AI 'cannot be defeated'"](https://www.bbc.com/news/technology-50573071) (2019): Lee Sedol's retirement
+- [Silver et al., "Mastering Chess and Shogi by Self-Play" (AlphaZero)](https://arxiv.org/abs/1712.01815) (arXiv, 2017): the chess/shogi generalization the lesson describes
+- [Schrittwieser et al., "Mastering Atari, Go, Chess and Shogi by Planning with a Learned Model" (MuZero)](https://arxiv.org/abs/1911.08265) (arXiv, 2019): the "not even told the rules" result
 :::

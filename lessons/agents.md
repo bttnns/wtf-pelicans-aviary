@@ -68,5 +68,5 @@ a disembodied predictor we taught to reach into the world and yank real stuff ba
 - Andrej Karpathy, ["How I use LLMs"](https://www.youtube.com/watch?v=EWvNQjAaOHw) (tool-use and Deep Research sections explain the mechanism without a bird; the bird was our addition.)
 - Yao et al., ["ReAct: Synergizing Reasoning and Acting in Language Models"](https://arxiv.org/abs/2210.03629) (arXiv, 2022): the founding paper on interleaving reasoning traces with tool calls.
 - Schick et al., ["Toolformer: Language Models Can Teach Themselves to Use Tools"](https://arxiv.org/abs/2302.04761) (NeurIPS 2023): how models learn when and how to call APIs in a self-supervised way.
-- Anthropic, ["Building effective agents"](https://www.anthropic.com/research/building-effective-agents) (2024): practical patterns: workflows vs. agents, orchestrator-worker, evaluator-optimizer loops.
+- Anthropic, ["Building effective agents"](https://www.anthropic.com/engineering/building-effective-agents) (2024): practical patterns: workflows vs. agents, orchestrator-worker, evaluator-optimizer loops.
 :::

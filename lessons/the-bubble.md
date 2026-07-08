@@ -28,7 +28,7 @@ a bubble is one sentence, kiddo: the spending is racing way out ahead of the rev
 
 > **!! VERIFIED NUMBERS !! DO NOT LOOK AWAY !!**
 >
-> In 2026, Amazon, Google, Meta, and Microsoft are collectively spending roughly **$600 billion** on AI infrastructure. Not over a decade. **IN ONE YEAR.** Goldman Sachs projects **$765 billion in annual AI capex in 2026 alone**, rising to $1.6 trillion per year by 2031. Dell'Oro Group projects cumulative data center investment of **$5.2 trillion through 2030.** The Stargate Initiative (OpenAI, SoftBank, Oracle) has committed $500 billion over four years just for U.S. data centers. These are the GDPs of medium-sized countries, poured into server farms. **POURED IN.** Like a pelican dumping a bucket.
+> In 2026, Amazon, Google, Meta, and Microsoft are collectively spending roughly **$600 billion** on AI infrastructure. Not over a decade. **IN ONE YEAR.** Goldman Sachs projects **$765 billion in annual AI capex in 2026 alone**, rising to $1.6 trillion per year by 2031. McKinsey projects roughly **$5.2 trillion of AI data center investment through 2030** (their base case), while Dell'Oro has annual data center capex hitting $1.7 trillion a year by 2030. The Stargate Initiative (OpenAI, SoftBank, Oracle) has committed $500 billion over four years just for U.S. data centers. These are the GDPs of medium-sized countries, poured into server farms. **POURED IN.** Like a pelican dumping a bucket.
 
 To achieve a modest 10% return, the industry would need roughly **$160 billion in new annual profit from AI alone**. Amazon's free cash flow is already projected to turn negative in 2026. Moody's reported **$662 billion in data center lease commitments** already signed, not yet commenced, sitting off-balance-sheet, like a pelican hiding a fish that has already gone bad. Investment is outrunning revenue. This is the part where a pelican economist tilts its head, stares into the middle distance, and quietly files for a smaller nest. A MUCH smaller nest.
 
@@ -96,10 +96,12 @@ so the whole pile is a wager: hundreds of billions bet that these things get goo
 **sources & further reading** (the receipts for the numbers above):
 
 - [Goldman Sachs, "Tracking Trillions: The Assumptions Shaping the Scale of the AI Build-Out"](https://www.goldmansachs.com/insights/articles/tracking-trillions-the-assumptions-shaping-scale-of-the-ai-build-out) the baseline model behind the $765B/year 2026 figure
-- [Dell'Oro Group, AI boom drives data center capex through 2030](https://www.delloro.com/news/ai-boom-drives-data-center-capex-to-1-7-trillion-by-2030/) the $5.2 trillion cumulative projection
+- [Dell'Oro Group, AI boom drives data center capex to $1.7 trillion by 2030](https://www.delloro.com/news/ai-boom-drives-data-center-capex-to-1-7-trillion-by-2030/) the $1.7 trillion-a-year run-rate by 2030
 - [Goldman Sachs, "Gen AI: Too Much Spend, Too Little Benefit?" (2024)](https://www.goldmansachs.com/insights/top-of-mind/gen-ai-too-much-spend-too-little-benefit) Acemoglu and Covello ask if the returns will ever arrive
 - [IEA, "Energy and AI" (2025)](https://www.iea.org/reports/energy-and-ai) data center electricity demand set to double by 2030
 - [David Cahn (Sequoia), "AI's $600B Question" (2024)](https://sequoiacap.com/article/ais-600b-question/) where is the revenue to justify the GPU spend?
 - [Moody's Ratings, "$662B in off-balance-sheet data-center lease commitments" (2026)](https://finance.yahoo.com/news/moody-flags-662-billion-risk-081000616.html) the hyperscaler leases not yet on the books
 - [CNBC, "AI spending approaches $700 billion in 2026, cash taking big hit"](https://www.cnbc.com/2026/02/06/google-microsoft-meta-amazon-ai-cash.html) the source for Amazon's free cash flow turning negative
+- [McKinsey, "The cost of compute: A $7 trillion race to scale data centers" (2025)](https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/the-cost-of-compute-a-7-trillion-dollar-race-to-scale-data-centers) the $5.2 trillion AI data center capex-through-2030 base case
+- [J.P. Morgan on the ~$650 billion annual revenue needed for a 10% return on the AI buildout](https://www.tomshardware.com/tech-industry/artificial-intelligence/usd650-billion-in-annual-revenue-required-to-deliver-10-percent-return-on-ai-buildout-investment-j-p-morgan-claims-equivalent-to-usd35-payment-from-every-iphone-user-or-usd180-from-every-netflix-subscriber-in-perpetuity) sell-side confirmation the profit hurdle is enormous
 :::

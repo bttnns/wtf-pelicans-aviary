@@ -67,4 +67,6 @@ and nobody set a single one of those billions of dials by hand. we grew a mind i
 - Yann LeCun (2022), ["A Path Towards Autonomous Machine Intelligence"](https://openreview.net/forum?id=BZ5a1r-kVsf) (the case that pure autoregressive LLMs lack a world model, and the JEPA / world-models direction)
 - Fei-Fei Li / World Labs, [on spatial intelligence](https://www.worldlabs.ai/about) (machines that understand 3D space, geometry, and physics, not just text)
 - Vaswani et al. (2017), ["Attention Is All You Need"](https://arxiv.org/abs/1706.03762) (the transformer, the token-by-token engine doing the blindfolded painting)
+- Assran et al. (2023), ["Self-Supervised Learning from Images with a Joint-Embedding Predictive Architecture" (I-JEPA)](https://arxiv.org/abs/2301.08243) (the concrete "world model" architecture LeCun is chasing)
+- Fei-Fei Li / World Labs, ["Spatial intelligence"](https://www.worldlabs.ai/blog) (Li's own articulation of the term)
 :::

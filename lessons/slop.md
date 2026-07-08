@@ -6,7 +6,7 @@ teaches: "AI slop, generative video, Sora, model collapse, synthetic data contam
 order: 14
 ---
 
-A pelican eats by scooping. It trusts that whatever it hauls up is mostly fish. The internet used to be the ocean, and fish were things humans made. Now the ocean is filling with cheap, mass-produced, machine-extruded content. The polite industry term is **synthetic media**. Everyone else calls it **slop**. Merriam-Webster named "slop" close to its word of the year for 2025, which is the kind of honor nobody throws a party for.
+A pelican eats by scooping. It trusts that whatever it hauls up is mostly fish. The internet used to be the ocean, and fish were things humans made. Now the ocean is filling with cheap, mass-produced, machine-extruded content. The polite industry term is **synthetic media**. Everyone else calls it **slop**. Merriam-Webster named "slop" its actual Word of the Year for 2025, which is the kind of honor nobody throws a party for.
 
 This is the one lesson where the joke and the danger are the same thing.
 
@@ -26,7 +26,7 @@ The reason is simple economics. Making content used to cost human time, the one 
 
 ## the will smith spaghetti yardstick
 
-On March 23, 2023, a Reddit user posted an AI clip of **Will Smith eating spaghetti**, made with an early open model called ModelScope. It was operatically horrifying: face melting, hands fused into rubbery paddles, noodles obeying their own private physics. The internet adopted it instantly as a **benchmark** for what AI video could not yet fake.
+In late March 2023, a Reddit user posted an AI clip of **Will Smith eating spaghetti**, made with an early open model called ModelScope. It was operatically horrifying: face melting, hands fused into rubbery paddles, noodles obeying their own private physics. The internet adopted it instantly as a **benchmark** for what AI video could not yet fake.
 
 Two years later, the test got passed. In May 2025, enthusiasts ran the exact same prompt through Google DeepMind's **Veo 3**: near-photoreal face, natural chewing, even AI-generated audio (hilariously crunchy, the new tell). From cursed to cinematic in about two years. That same leap in capability is what makes the flood possible.
 
@@ -84,7 +84,7 @@ this museum is anti-slop on every axis: one prompt, no retries, no cherry pickin
 :::sources
 **sources & further reading** (the receipts, so you can check the pelican is not slopping you):
 
-- [Wikipedia, "AI slop"](https://en.wikipedia.org/wiki/AI_slop) the definition, the economics, and Merriam-Webster naming "slop" a word of 2025
+- [Wikipedia, "AI slop"](https://en.wikipedia.org/wiki/AI_slop) the definition, the economics, and Merriam-Webster naming "slop" its 2025 Word of the Year
 - [Wikipedia, "Will Smith Eating Spaghetti test"](https://en.wikipedia.org/wiki/Will_Smith_Eating_Spaghetti_test) the 2023 ModelScope original as the AI-video benchmark, and the 2025 Veo 3 redo
 - [PetaPixel, "Google's Veo 3 Nails the Infamous Will Smith Eating Spaghetti Test" (May 2025)](https://petapixel.com/2025/05/28/googles-veo-3-nails-the-infamous-will-smith-eating-spaghetti-test/)
 - [OpenAI, "Sora is here"](https://openai.com/index/sora-is-here/) and [Wikipedia, "Sora"](https://en.wikipedia.org/wiki/Sora_(text-to-video_model)) (announced Feb 2024, released Dec 2024, Sora 2 app Sept 30, 2025)
@@ -92,4 +92,5 @@ this museum is anti-slop on every axis: one prompt, no retries, no cherry pickin
 - Shumailov et al., ["AI models collapse when trained on recursively generated data"](https://www.nature.com/articles/s41586-024-07566-y) (*Nature* 631, 755-759, 2024): the canonical model-collapse paper
 - [The Conversation, "From shrimp Jesus to fake self-portraits" (2024)](https://theconversation.com/from-shrimp-jesus-to-fake-self-portraits-ai-generated-images-have-become-the-latest-form-of-social-media-spam-226903) and the [Stanford Internet Observatory study on AI spam on Facebook](https://cyber.fsi.stanford.edu/news/ai-spam-accounts-build-followers)
 - [Fast Company on Aitana Lopez](https://www.fastcompany.com/91546466/she-has-400000-instagram-followers-and-major-brand-deals-shes-also-ai), the AI influencer with real brand deals and no body
+- [Merriam-Webster, Word of the Year 2025: "slop"](https://www.merriam-webster.com/wordplay/word-of-the-year) the primary source for the Word-of-the-Year claim
 :::

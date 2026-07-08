@@ -28,7 +28,7 @@ Radical transparency: a value I can afford because there is no competitive advan
 
 You already know the bird's working memory from the [context window](/pelicanplus/context-window) lesson: immediate, precise, wiped every new chat. So treat the model as a **brilliant pelican-drawing intern with total amnesia** you met in an elevator. It knows nothing about your company, your codebase, or what you said thirty seconds ago. Every conversation starts in a blank wetland.
 
-**Context engineering** is the discipline of placing the right information in front of the model at the right moment: relevant documents, a worked example or two, the constraints that actually matter. Andrej Karpathy named it in 2025; Simon Willison explained why the rename mattered. "Prompt engineering" had been colonized by Twitter threads about magic words and jailbreak tricks. Context engineering points at the actual craft: what goes in the window, in what order, and why. (The other one has a LinkedIn certification. SQUAWK.)
+**Context engineering** is the discipline of placing the right information in front of the model at the right moment: relevant documents, a worked example or two, the constraints that actually matter. Andrej Karpathy popularized the term in 2025; Simon Willison explained why the rename mattered. "Prompt engineering" had been colonized by Twitter threads about magic words and jailbreak tricks. Context engineering points at the actual craft: what goes in the window, in what order, and why. (The other one has a LinkedIn certification. SQUAWK.)
 
 The flip side, also from that lesson: more is not better. Irrelevant tokens *distract* the bird and lower accuracy (the "lost in the middle" effect, extremely relatable if you have sat in a long meeting). The optimal context is curated: short, on-topic, no twelve tangents. This is why "new chat" is a power move. The bird does not miss the old conversation. It never knew anything was anywhere.
 
@@ -94,4 +94,5 @@ same frozen bird, two prompts: garbage from the lazy one, a clean side-view peli
 - OpenAI, ["Prompt engineering"](https://platform.openai.com/docs/guides/prompt-engineering) (six strategies; reasoning models, few-shot patterns)
 - Simon Willison, ["Context engineering"](https://simonwillison.net/2025/jun/27/context-engineering/) (why the rename mattered)
 - Brown et al. (2020), ["Language Models are Few-Shot Learners" (GPT-3)](https://arxiv.org/abs/2005.14165) (the result that made in-context examples, the heart of prompting, actually work)
+- Liu et al. (2023), ["Lost in the Middle: How Language Models Use Long Contexts"](https://arxiv.org/abs/2307.03172) (the primary source for the "lost in the middle" effect the lesson builds on)
 :::

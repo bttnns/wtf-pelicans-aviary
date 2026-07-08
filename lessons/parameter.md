@@ -68,4 +68,5 @@ not one of those billion dials was set by a human, your little meat-brain. we GR
 - Kaplan et al. (2020), ["Scaling Laws for Neural Language Models"](https://arxiv.org/abs/2001.08361) (loss as a power-law of parameters, data, and compute)
 - Hoffmann et al. (2022), ["Training Compute-Optimal Large Language Models" (Chinchilla)](https://arxiv.org/abs/2203.15556) (optimal token-to-parameter ratio for a given compute budget)
 - Meta AI (2023), ["Llama 2: Open Foundation and Fine-Tuned Chat Models"](https://ai.meta.com/research/publications/llama-2-open-foundation-and-fine-tuned-chat-models/) (1.7M GPU-hour training figure for the 70B model)
+- Meta AI (2025), ["The Llama 4 herd"](https://ai.meta.com/blog/llama-4-multimodal-intelligence/) (primary source for the Scout figures: 10M context, 109B/17B, single H100)
 :::

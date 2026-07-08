@@ -94,7 +94,7 @@ Hand your local bird the sacred prompt and see what it nests. It will not always
 
 The frontier flock is raised on tens of thousands of GPUs. The biggest closed models do not publish parameter counts, but the working assumption in 2026 is hundreds of billions active per token, trained on 15 to 30 trillion tokens. Your backyard bird is 3 to 70 billion and fits on a laptop.
 
-But watch how fast that gap closes. Open-weight models stopped chasing raw parameter counts and started winning on benchmarks. DeepSeek V4 Pro ties the closed frontier on agentic coding. Kimi K2.6 (1T MoE, Modified MIT) sits at number 4 in the global intelligence index. A 7 to 8 billion bird you can run at home today clears the bar GPT-3.5 (175B) set in 2022, and open-weight 30 to 70 billion birds now out-draw the original GPT-4 and Claude 3 Opus from two years ago.
+But watch how fast that gap closes. Open-weight models stopped chasing raw parameter counts and started winning on benchmarks. DeepSeek V4 Pro ties the closed frontier on agentic coding. Kimi K2.6 (1T MoE, Modified MIT) sits at number 4 in the global intelligence index. A 7 to 8 billion bird you can run at home today clears the bar GPT-3.5 (the ~175B model behind the first ChatGPT) set in 2022, and open-weight 30 to 70 billion birds now out-draw the original GPT-4 and Claude 3 Opus from two years ago.
 
 **Today's backyard bird is last year's frontier model, minus the warehouse.** Every year the gap closes another notch, and the bird on your laptop gets a little less loco. A little. Not entirely.
 
@@ -112,4 +112,6 @@ You can run a model for the price of electricity. So why is the rest of the indu
 - [LM Studio (lmstudio.ai)](https://lmstudio.ai) desktop GUI for browsing and running local models
 - [Apple MLX (ml-explore/mlx on GitHub)](https://github.com/ml-explore/mlx) Apple's ML framework tuned for Apple Silicon
 - [Hugging Face Models Hub](https://huggingface.co/models) 2.9 million models, the world's open-weights aviary
+- [Andrej Karpathy, "llama2.c"](https://github.com/karpathy/llama2.c) the "140 GB + ~500 lines of C" two-files claim
+- [Georgi Gerganov et al., "llama.cpp"](https://github.com/ggml-org/llama.cpp) the inference engine and GGUF quantization under Ollama and LM Studio
 :::
